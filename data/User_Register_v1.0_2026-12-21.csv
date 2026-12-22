@@ -1,0 +1,61 @@
+user_id,full_name,email,company_name,job_role,primary_use_case,trial_start_date,email_consent
+U1001,Aarav Garcia,aarav.garcia.01@example.com,Bluepeak Systems,IT Manager,Reporting,2026-12-09,Yes
+U1002,Maya Okafor,maya.okafor.02@example.com,Quill Studio,Marketing Manager,Automation,2026-12-02,Yes
+U1003,Liam Nguyen,liam.nguyen.03@example.com,Orbit Works,IT Manager,Integrations,2026-12-01,No
+U1004,Sofia Iyer,sofia.iyer.04@example.com,Harbor Ops,IT Manager,Integrations,2026-12-11,Yes
+U1005,Noah Patel,noah.patel.05@example.com,Quill Studio,Operations Lead,Reporting,2026-11-28,Yes
+U1006,Isha Mueller,isha.mueller.06@example.com,Orbit Works,Sales Manager,Reporting,2026-11-25,Yes
+U1007,Ethan Sharma,ethan.sharma.07@example.com,Maple Stack,Data Analyst,Integrations,2026-12-03,Yes
+U1008,Zara Rossi,zara.rossi.08@example.com,Orbit Works,IT Manager,Automation,2026-11-30,Yes
+U1009,Kabir Reddy,kabir.reddy.09@example.com,Sunrise Tools,Operations Lead,Automation,2026-12-13,Yes
+U1010,Emma Brown,emma.brown.10@example.com,Sunrise Tools,Sales Manager,Integrations,2026-11-29,Yes
+U1011,Arjun Cohen,arjun.cohen.11@example.com,Quill Studio,IT Manager,Automation,2026-12-13,Yes
+U1012,Olivia Khan,olivia.khan.12@example.com,Ridge Analytics,Operations Lead,Integrations,2026-12-13,Yes
+U1013,Rohan Silva,rohan.silva.13@example.com,Bluepeak Systems,Founder,Integrations,2026-11-30,Yes
+U1014,Mia Smith,mia.smith.14@example.com,Cedar Metrics,IT Manager,Automation,2026-12-05,Yes
+U1015,Lucas Tanaka,lucas.tanaka.15@example.com,Ridge Analytics,IT Manager,Integrations,2026-12-14,Yes
+U1016,Anaya Garcia,anaya.garcia.16@example.com,Maple Stack,Founder,Reporting,2026-11-28,Yes
+U1017,Omar Okafor,omar.okafor.17@example.com,Cedar Metrics,Data Analyst,Integrations,2026-12-03,No
+U1018,Chloe Nguyen,chloe.nguyen.18@example.com,Pinecrest Data,Founder,Automation,2026-12-04,Yes
+U1019,Vihaan Iyer,vihaan.iyer.19@example.com,Orbit Works,IT Manager,Integrations,2026-12-04,Yes
+U1020,Grace Patel,grace.patel.20@example.com,Ridge Analytics,Data Analyst,Integrations,2026-12-12,Yes
+U1021,Aarav Mueller,aarav.mueller.21@example.com,Vertex Labs,Data Analyst,Automation,2026-11-30,Yes
+U1022,Maya Sharma,maya.sharma.22@example.com,Maple Stack,Operations Lead,Automation,2026-12-07,Yes
+U1023,Liam Rossi,liam.rossi.23@example.com,Quill Studio,IT Manager,Reporting,2026-11-28,Yes
+U1024,Sofia Reddy,sofia.reddy.24@example.com,Bluepeak Systems,Marketing Manager,Automation,2026-12-15,Yes
+U1025,Noah Brown,noah.brown.25@example.com,Sunrise Tools,Founder,Reporting,2026-12-14,Yes
+U1026,Isha Cohen,isha.cohen.26@example.com,Quill Studio,IT Manager,Automation,2026-12-12,Yes
+U1027,Ethan Khan,ethan.khan.27@example.com,Vertex Labs,Data Analyst,Automation,2026-12-01,Yes
+U1028,Zara Silva,zara.silva.28@example.com,Ridge Analytics,Data Analyst,Reporting,2026-11-29,Yes
+U1029,Kabir Smith,kabir.smith.29@example.com,Ridge Analytics,Marketing Manager,Integrations,2026-11-27,Yes
+U1030,Emma Tanaka,emma.tanaka.30@example.com,Ridge Analytics,IT Manager,Integrations,2026-11-26,Yes
+U1031,Arjun Garcia,arjun.garcia.31@example.com,Ridge Analytics,Data Analyst,Reporting,2026-12-04,Yes
+U1032,Olivia Okafor,olivia.okafor.32@example.com,Maple Stack,Founder,Integrations,2026-11-28,Yes
+U1033,Rohan Nguyen,rohan.nguyen.33@example.com,Quill Studio,IT Manager,Integrations,2026-11-25,No
+U1034,Mia Iyer,mia.iyer.34@example.com,Vertex Labs,Sales Manager,Integrations,2026-12-15,Yes
+U1035,Lucas Patel,lucas.patel.35@example.com,Orbit Works,Marketing Manager,Integrations,2026-12-14,Yes
+U1036,Anaya Mueller,anaya.mueller.36@example.com,Vertex Labs,Sales Manager,Automation,2026-11-28,Yes
+U1037,Omar Sharma,omar.sharma.37@example.com,Ridge Analytics,Operations Lead,Reporting,2026-11-26,Yes
+U1038,Chloe Rossi,chloe.rossi.38@example.com,Cedar Metrics,Data Analyst,Integrations,2026-11-28,Yes
+U1039,Vihaan Reddy,vihaan.reddy.39@example.com,Cedar Metrics,Sales Manager,Integrations,2026-12-06,Yes
+U1040,Grace Brown,grace.brown.40@example.com,Lumen Cloudware,Marketing Manager,Reporting,2026-12-13,Yes
+U1041,Aarav Cohen,aarav.cohen.41@example.com,Maple Stack,Operations Lead,Reporting,2026-12-03,Yes
+U1042,Maya Khan,maya.khan.42@example.com,Lumen Cloudware,Operations Lead,Reporting,2026-12-08,Yes
+U1043,Liam Silva,liam.silva.43@example.com,Maple Stack,Sales Manager,Automation,2026-11-25,Yes
+U1044,Sofia Smith,sofia.smith.44@example.com,Lumen Cloudware,Sales Manager,Automation,2026-12-07,Yes
+U1045,Noah Tanaka,noah.tanaka.45@example.com,Quill Studio,Sales Manager,Reporting,2026-12-06,Yes
+U1046,Isha Garcia,isha.garcia.46@example.com,Harbor Ops,Data Analyst,Reporting,2026-12-04,Yes
+U1047,Ethan Okafor,ethan.okafor.47@example.com,Lumen Cloudware,Operations Lead,Automation,2026-11-26,Yes
+U1048,Zara Nguyen,zara.nguyen.48@example.com,Bluepeak Systems,Marketing Manager,Integrations,2026-11-26,No
+U1049,Kabir Iyer,kabir.iyer.49@example.com,Ridge Analytics,Data Analyst,Automation,2026-12-07,Yes
+U1050,Emma Patel,emma.patel.50@example.com,Harbor Ops,IT Manager,Integrations,2026-12-07,Yes
+U1051,Arjun Mueller,arjun.mueller.51@example.com,Maple Stack,Marketing Manager,Reporting,2026-12-12,Yes
+U1052,Olivia Sharma,olivia.sharma.52@example.com,Atlas Flow,Operations Lead,Integrations,2026-12-02,Yes
+U1053,Rohan Rossi,rohan.rossi.53@example.com,Ridge Analytics,Marketing Manager,Reporting,2026-11-25,Yes
+U1054,Mia Reddy,mia.reddy.54@example.com,Orbit Works,Operations Lead,Integrations,2026-12-14,Yes
+U1055,Lucas Brown,lucas.brown.55@example.com,Ridge Analytics,Sales Manager,Reporting,2026-12-04,Yes
+U1056,Anaya Cohen,anaya.cohen.56@example.com,Bluepeak Systems,IT Manager,Integrations,2026-12-08,Yes
+U1057,Omar Khan,omar.khan.57@example.com,Ridge Analytics,Founder,Integrations,2026-12-12,Yes
+U1058,Chloe Silva,chloe.silva.58@example.com,Vertex Labs,IT Manager,Integrations,2026-12-08,Yes
+U1059,Vihaan Smith,vihaan.smith.59@example.com,Vertex Labs,Data Analyst,Reporting,2026-11-29,Yes
+U1060,Grace Tanaka,grace.tanaka.60@example.com,Atlas Flow,Founder,Reporting,2026-12-12,Yes

@@ -2,6 +2,8 @@
 
 **A practice project by Ankit Verma.** It uses sample data. It has not been run in a live Salesforce Marketing Cloud (SFMC) account, so there are no campaign results here.
 
+**Short version:** [9-slide summary (PDF)](SFMC-practice-project-Ankit-Verma.pdf)
+
 ## The problem
 
 A software company offers a free trial. It wants to email only the trial users who really use the product, and only if they agreed to get email.
@@ -56,6 +58,17 @@ Counts are for 21 December 2026. The query uses today's date, so they change ove
 
 See the [SQL query](sql/Trial_Activation_Query_v1.0_2026-12-21.sql).
 
+## The tricky part
+
+A user can have many uses in total and still not be active now.
+
+| User | All uses | Uses in the last 14 days | Result |
+|---|---|---|---|
+| U1004 | 6 | 3 | OUT |
+| U1001 | 5 | 5 | IN |
+
+If the query counted all uses, U1004 would get the email by mistake. So it filters to the last 14 days first, and then asks for 5 or more uses.
+
 ## The journey
 
 ```mermaid
@@ -87,7 +100,7 @@ flowchart TD
 
 Five test users check the edges of the rule. See the [test cases](docs/test-cases.md).
 
-I checked the query logic in SQLite, with the date functions adapted, using the sample files. The first run picked 29 users. A second run picked 0.
+The query logic was checked in SQLite, with the date functions adapted, using the sample files. The first run picked 29 users. A second run picked 0.
 
 ## What is in this project
 
